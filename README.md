@@ -9,17 +9,12 @@ I am a **Professional-level Cloud & DevOps Engineer** specializing in building r
 ### 📜 Verified Professional Credentials
 
 <div align="left">
-  <a href="https://www.credly.com/badges/f2c181a3-5cb0-484f-8034-969f8ae17fd9/" target="_blank">
+  <a href="https://www.credly.com/badges/f2c181a3-5cb0-484f-8034-969f8ae17fd9/" alt="AWS Certified DevOps Engineer – Professional" target="_blank">
     <img src="https://images.credly.com/size/340x340/images/2d5740bc-80b6-43d9-959c-6a4ec73e6398/image.png" width="130" height="130" alt="AWS Certified DevOps Engineer – Professional">
   </a>
-  <a href="https://www.credly.com/badges/b9f0880c-602e-4d58-80c1-c0fed5cbba97" target="_blank">
-    <img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="115" height="115" alt="AWS Certified Solutions Architect – Associate">
   </a>
-  <a href="https://www.credly.com/badges/9b6e84d4-59e5-470b-88a4-57771694f272" target="_blank">
+  <a href="https://www.credly.com/badges/9b6e84d4-59e5-470b-88a4-57771694f272" alt="Adobe Professional – AEM Sites Business Practitioner" target="_blank">
     <img src="https://images.credly.com/size/340x340/images/61026079-0524-4f05-87f5-22d7168d141e/image.png" width="115" height="115" alt="Adobe Professional – AEM Sites Business Practitioner">
-  </a>
-  <a href="https://www.credly.com/badges/f2c181a3-5cb0-484f-8034-969f8ae17fd9/" target="_blank">
-    <img src="https://images.credly.com/size/340x340/images/0063d974-0b30-4244-8c03-386e713c301d/630f74a5-2f30-40c4-8c06-4da1d3e8a5b3.png" width="110" height="110" alt="AWS Certified Cloud Practitioner">
   </a>
 </div>
 
